@@ -41,11 +41,11 @@ python
 
 2. read in the necessary function
 
-from tm2py_utils.scripts.archive import parse_cli_archive
+from tm2py_utils.scripts.archive import archive
 
 3. run the archive function
  
-parse_cli_archive(r'C:\path\to\model\run\directory', r'C:\path\to\archive\run\directory')"
+archive(r'C:\path\to\model\run\directory', r'C:\path\to\archive\run\directory', 'runlabel')
 ```
 
 ## 🧠 Notes
