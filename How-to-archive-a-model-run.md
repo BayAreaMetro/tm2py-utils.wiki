@@ -5,7 +5,6 @@ This script (`archive.py`) compresses selected output folders from a model run d
 ## 📋 Prerequisites
 
 - **Anaconda** installed  
-- **Visual Studio** (not VS Code) configured for Python development  
 - A Conda environment with the required packages:
   ```bash
   conda create -n tm2py-utils python=3.10 py7zr tqdm
