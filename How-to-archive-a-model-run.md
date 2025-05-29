@@ -35,7 +35,16 @@ tm2py-utils/
 From a terminal in the **repo root** (`C:\GitHub\tm2py-utils`):
 
 ```bash
-python -c "from tm2py_utils.scripts.archive import parse_cli_archive; \
+1. start python
+
+python
+
+2. read in the necessary function
+
+from tm2py_utils.scripts.archive import parse_cli_archive
+
+3. run the archive function
+ 
 parse_cli_archive(r'C:\path\to\model\run\directory', r'C:\path\to\archive\run\directory')"
 ```
 
