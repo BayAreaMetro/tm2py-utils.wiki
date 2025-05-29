@@ -35,10 +35,8 @@ tm2py-utils/
 From a terminal in the **repo root** (`C:\GitHub\tm2py-utils`):
 
 ```bash
-conda activate tm2py-utils
-python tm2py_utils/scripts/archive.py \
-  "C:/Data/model_runs/run_2025_05" "C:/Data/archives" \
-  --7z "bin/7z.exe"
+python -c "from tm2py_utils.scripts.archive import parse_cli_archive; \
+parse_cli_archive(r'C:\path\to\model\run\directory', r'C:\path\to\archive\run\directory')"
 ```
 
 ## 🧠 Notes
