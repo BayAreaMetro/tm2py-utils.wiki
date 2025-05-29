@@ -30,54 +30,8 @@ tm2py-utils/
 - **7z executable**: `bin/7z.exe`  
 - **Archive script**: `tm2py_utils/scripts/archive.py`
 
-## ✅ Usage in Visual Studio
 
-1. **Open the Project**  
-   - Launch Visual Studio  
-   - Open the `tm2py-utils` folder as a Python project  
-
-2. **Add `archive.py`**  
-   - In **Solution Explorer**, right-click your project → **Add → Existing Item…**  
-   - Navigate to `tm2py_utils/scripts/archive.py` and add it  
-
-3. **Set as Startup File**  
-   - Right-click `archive.py` → **Set as Startup File**  
-
-4. **Configure Debug Arguments**  
-   - Right-click the project → **Properties** → **Debug** tab  
-   - Under **Script Arguments**, enter:
-     ```
-     "<ABS_PATH_TO_MODEL_RUN>" "<ABS_PATH_TO_ARCHIVE_DIR>" --7z "../bin/7z.exe"
-     ```
-     - `<ABS_PATH_TO_MODEL_RUN>`: full path to the folder you want to archive  
-     - `<ABS_PATH_TO_ARCHIVE_DIR>`: full path where archives will be saved  
-     - `--7z "../bin/7z.exe"` points to the 7z executable relative to the script’s working dir  
-     > Use quotes if paths contain spaces.
-
-5. **Run**  
-   - Press **F5** or click **Start**  
-   - The script will:
-     - Collect files from predefined subfolders  
-     - Create a timestamped `.7z` in `<ARCHIVE_DIR>`  
-     - Write `ARCHIVED.txt` in the `<MODEL_RUN>` folder  
-
-## 📤 Example
-
-```text
-# From repo root C:\GitHub\tm2py-utils
-Model Run Dir:     C:\Data\model_runs\run_2025_05
-Archive Output Dir:C:\Data\archives
-7z Exec (rel):     ..\bin\7z.exe
-```
-
-After running, you’ll see:
-
-```
-C:\Data\archives\2025-05-29_14-30-00.7z
-C:\Data\model_runs\run_2025_05\ARCHIVED.txt
-```
-
-## 🔧 CLI Alternative
+## 🔧 Run the script
 
 From a terminal in the **repo root** (`C:\GitHub\tm2py-utils`):
 
